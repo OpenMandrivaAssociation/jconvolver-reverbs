@@ -3,10 +3,10 @@ Name:	jconvolver-reverbs
 # Keep in sync with the %%version of jconvolver
 Version:	1.1.0
 Release:	1
-License:	GPLv2+
+License:	GPL-2.0-or-later
 Group:	Sound
-Url:	https://www.kokkinizita.net/linuxaudio/
-Source0:	http://www.kokkinizita.net/linuxaudio/downloads/%{name}.tar.bz2
+Url:	https://kokkinizita.linuxaudio.org/linuxaudio/
+Source0:	https://kokkinizita.linuxaudio.org/linuxaudio/downloads/%{name}.tar.bz2
 BuildArch:	noarch
 
 %description
