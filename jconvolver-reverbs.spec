@@ -2,7 +2,7 @@ Summary:	Reverb impulse response data files for JConvolver
 Name:	jconvolver-reverbs
 # Keep in sync with the %%version of jconvolver
 Version:	1.1.0
-Release:	1
+Release:	2
 License:	GPL-2.0-or-later
 Group:	Sound
 Url:	https://kokkinizita.linuxaudio.org/linuxaudio/
